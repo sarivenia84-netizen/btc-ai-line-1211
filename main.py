@@ -2,6 +2,8 @@
 """make.fun competition entry: u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0
 
 Writes the entry line to /output/entry.txt for the One Line for 2027: Bitcoin and AI competition.
+
+The line forecasts that by end-2027 AI agents will transact in stablecoins while Bitcoin remains human-held collateral, not money agents spend.
 """
 
 import os
